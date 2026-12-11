@@ -5,3 +5,7 @@
 *.cpp
 *.h
 CMakeLists.txt
+
+# language markers only — no implementation source
+!paw-executor.cpp
+!helper.py
