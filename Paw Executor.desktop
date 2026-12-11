@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Paw Executor
+GenericName=Luau Executor
+Comment=Paw Executor — compiled C++/Qt application
+Exec=/home/s/Documents/paw-exucotion/Needs to run/paw-executor
+Icon=/home/s/Documents/paw-exucotion/Needs to run/paw-icon.png
+Terminal=false
+Categories=Development;Utility;Game;
+StartupNotify=true
+StartupWMClass=paw executor
